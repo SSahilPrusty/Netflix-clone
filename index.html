@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Netflix India - Watch Shows Online , Watch movies online </title>
+<title>Netflix India - Watch Shows Online, Watch movies online</title>
 <link rel="stylesheet" href="net.css">
 </head>
 
 <body>
 
 <div class="bg">
-    <img  src="images/bg.jpg">
+    <img src="images/bg.jpg">
 
   <div class="overlay">
 
      <div class="logo">
-        <img  style="height: 90px; width: 190px;" src="images/logo.png">
+        <img style="height: 90px; width: 190px;" src="images/logo.png">
 
         <button class="Home">English</button>
         <button class="signin">Sign In</button>
@@ -34,5 +34,131 @@
   </div>
 </div>
 
+<!-- Trending Now Section -->
+<div class="trending-section">
+    <h2 class="trending-header">Trending Now</h2>
+
+    <div class="carousel-container">
+        <!-- Left Navigation Button -->
+        <button class="nav-button left" onclick="scrollCarousel('left')">
+            &#8249;
+        </button>
+
+        <!-- Right Navigation Button -->
+        <button class="nav-button right" onclick="scrollCarousel('right')">
+            &#8250;
+        </button>
+
+        <div class="carousel-wrapper" id="carousel">
+            <div class="carousel-content">
+                <!-- Item 1 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop" alt="Dhurandhar" class="item-image">
+                    <div class="rank-number">1</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Dhurandhar</div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=400&h=600&fit=crop" alt="Chhakaree" class="item-image">
+                    <div class="rank-number">2</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Chhakaree</div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=400&h=600&fit=crop" alt="Great Indian Kapil Show" class="item-image">
+                    <div class="rank-number">3</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Great Indian Kapil Show</div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=400&h=600&fit=crop" alt="Ek Ishak Mein" class="item-image">
+                    <div class="rank-number">4</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Ek Ishak Mein</div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1574267432644-f610cab3a5e4?w=400&h=600&fit=crop" alt="Vladimir" class="item-image">
+                    <div class="rank-number">5</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Vladimir</div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=600&fit=crop" alt="Trending Title 6" class="item-image">
+                    <div class="rank-number">6</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Trending Title 6</div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop" alt="Trending Title 7" class="item-image">
+                    <div class="rank-number">7</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Trending Title 7</div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&h=600&fit=crop" alt="Trending Title 8" class="item-image">
+                    <div class="rank-number">8</div>
+                    <div class="item-overlay"></div>
+                    <div class="item-title">Trending Title 8</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- MORE REASONS TO JOIN -->
+<div class="reasons">
+   <h1 class="join">More reasons to join</h1>
+
+    <div class="reasons-container">
+        <div class="reason-box tv">
+            <h2>Enjoy on your TV</h2>
+            <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+            <div class="icon-container">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="TV">
+            </div>
+        </div>
+
+        <div class="reason-box offline">
+            <h2>Download your shows to watch offline</h2>
+            <p>Save your favourites easily and always have something to watch.</p>
+            <div class="icon-container">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="Download">
+            </div>
+        </div>
+
+        <div class="reason-box watch">
+            <h2>Watch everywhere</h2>
+            <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+            <div class="icon-container">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/device-pile-in.png" alt="Devices">
+
+            </div>
+        </div>
+
+        <div class="reason-box kids">
+            <h2>Create profiles for kids</h2>
+            <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+            <div class="icon-container">
+             <img src="https://occ-0-2484-3663.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABVr8nYuAg0xDpXDv0VI9HUoH7r2aGp4TKRCsKNQrMwxzTtr-NlwOHeS8bCI2oeZddmu3nMYr3j9MjYhHyjBASb1FaOGYZNYvPBCL.png" alt="Kids">
+            </div>
+        </div>
+    </div>
+</div>
 </body>
 </html>
